@@ -1,0 +1,6 @@
+{
+  "name": "GameVerse",
+  "description": "GameVerse — zamonaviy, interaktiv 2D va 3D brauzer mini-o‘yinlar platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
